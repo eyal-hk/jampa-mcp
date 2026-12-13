@@ -6,7 +6,24 @@ This repository contains public installation settings. A Jampa account and sign-
 
 **Server** `https://jampa-api.jampa.ai/mcp` · Streamable HTTP · OAuth with PKCE
 
-## Install
+## Install from this repository
+
+Use one method per client. If you already configured this server manually, remove the duplicate configuration before adding the plugin.
+
+**Claude Code** — Run the following in a Claude Code conversation.
+
+```text
+/plugin install jampa --marketplace eyal-hk/jampa-mcp
+```
+
+**Codex** — Run these commands in a terminal with the Codex CLI and Node.js installed. Select the plugin in a new conversation. The first connection may open your default browser.
+
+```sh
+codex plugin marketplace add eyal-hk/jampa-mcp
+codex plugin add jampa@jampa-mcp
+```
+
+## Manual setup and other clients
 
 * [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=Jampa&config=%7B%22url%22%3A%22https%3A%2F%2Fjampa-api.jampa.ai%2Fmcp%22%2C%22oauth%22%3A%7B%22clientId%22%3A%22jampa-desktop-mcp%22%2C%22redirectUri%22%3A%22http%3A%2F%2F127.0.0.1%3A8769%2Foauth%2Fcallback%22%2C%22oauthScopes%22%3A%5B%22jampa.read%22%2C%22jampa.write%22%5D%7D%7D) or merge [kiro.json](kiro.json) into your MCP settings.
 * [Add to Cursor](https://cursor.com/install-mcp?name=jampa&config=eyJ1cmwiOiJodHRwczovL2phbXBhLWFwaS5qYW1wYS5haS9tY3AiLCJhdXRoIjp7IkNMSUVOVF9JRCI6ImphbXBhLWN1cnNvciIsInNjb3BlcyI6WyJqYW1wYS5yZWFkIiwiamFtcGEud3JpdGUiXX19) or merge [mcp.json](mcp.json) into your Cursor settings.
