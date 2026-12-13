@@ -10,9 +10,10 @@
   "plugins": [
     {
       "name": "jampa",
+      "displayName": "Jampa",
       "source": "./",
       "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }

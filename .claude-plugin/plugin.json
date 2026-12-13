@@ -1,6 +1,7 @@
 {
   "name": "jampa",
-  "version": "1.0.0",
+  "displayName": "Jampa",
+  "version": "1.0.1",
   "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
   "author": {
     "name": "Jampa",
