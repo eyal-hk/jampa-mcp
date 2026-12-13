@@ -1,0 +1,12 @@
+{
+  "name": "jampa",
+  "version": "1.0.0",
+  "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
+  "author": {
+    "name": "Jampa",
+    "email": "info@jampa.ai"
+  },
+  "homepage": "https://admin.jampa.ai/ai-connections/help",
+  "logo": "logo.png",
+  "mcpServers": "mcp.json"
+}
