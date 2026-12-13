@@ -1,0 +1,10 @@
+{
+  "jampa": {
+    "type": "http",
+    "url": "https://jampa-api.jampa.ai/mcp",
+    "oauth": {
+      "clientId": "jampa-claude-code",
+      "callbackPort": 8767
+    }
+  }
+}

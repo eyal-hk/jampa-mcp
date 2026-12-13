@@ -1,0 +1,10 @@
+[[mcp_servers]]
+name = "jampa"
+transport = "streamable-http"
+url = "https://jampa-api.jampa.ai/mcp"
+
+[mcp_servers.auth]
+type = "oauth"
+client_id = "jampa-vibe-cli"
+redirect_port = 47823
+scopes = ["jampa.read","jampa.write"]

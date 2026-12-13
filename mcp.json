@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jampa": {
+      "url": "https://jampa-api.jampa.ai/mcp",
+      "auth": {
+        "CLIENT_ID": "jampa-cursor",
+        "scopes": [
+          "jampa.read",
+          "jampa.write"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "jampa",
+  "version": "1.0.0",
+  "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
+  "mcpServers": {
+    "jampa": {
+      "httpUrl": "https://jampa-api.jampa.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "jampa-gemini-cli",
+        "redirectUri": "http://127.0.0.1:8765/oauth/callback",
+        "scopes": [
+          "jampa.read",
+          "jampa.write"
+        ]
+      }
+    }
+  }
+}

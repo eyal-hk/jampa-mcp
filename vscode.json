@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "jampa": {
+      "type": "http",
+      "url": "https://jampa-api.jampa.ai/mcp",
+      "oauthClientId": "jampa-vscode"
+    }
+  }
+}

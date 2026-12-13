@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "jampa": {
+      "url": "https://jampa-api.jampa.ai/mcp",
+      "oauth": {
+        "clientId": "jampa-desktop-mcp",
+        "redirectUri": "http://127.0.0.1:8769/oauth/callback",
+        "oauthScopes": [
+          "jampa.read",
+          "jampa.write"
+        ]
+      }
+    }
+  }
+}
