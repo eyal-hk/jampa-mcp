@@ -1,0 +1,35 @@
+{
+  "name": "jampa",
+  "description": "Review the meetings shared with you, their tasks, your goals and your saved Jampa conversations. You can rename, archive or delete your own eligible conversations. Sign in with your Jampa account. For clinical questions, contact your practitioner.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jampa",
+    "email": "info@jampa.ai",
+    "url": "https://jampa.ai"
+  },
+  "homepage": "https://admin.jampa.ai/ai-connections/help",
+  "interface": {
+    "displayName": "Jampa",
+    "shortDescription": "Meetings, goals and chats",
+    "longDescription": "Review the meetings shared with you, their tasks, your goals and your saved Jampa conversations. You can rename, archive or delete your own eligible conversations. Sign in with your Jampa account. For clinical questions, contact your practitioner.",
+    "developerName": "Jampa",
+    "category": "Healthcare",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://admin.jampa.ai/ai-connections/help",
+    "privacyPolicyURL": "https://admin.jampa.ai/ai-connections/privacy",
+    "defaultPrompt": [
+      "אילו תיקים זמינים לי בג׳מפה?",
+      "סכם לי את הפגישה האחרונה ששותפה איתי.",
+      "אילו מטרות נשמרו בתיק שלי?"
+    ],
+    "brandColor": "#356156",
+    "composerIcon": "./logo.png",
+    "logo": "./logo.png",
+    "termsOfServiceURL": "https://admin.jampa.ai/ai-connections/terms",
+    "supportURL": "https://admin.jampa.ai/ai-connections/help"
+  },
+  "mcpServers": "./desktop.json"
+}
