@@ -1,0 +1,24 @@
+{
+  "name": "jampa",
+  "displayName": "Jampa",
+  "description": "Find your Jampa meetings, review shared summaries, and revisit personal goals and saved conversations with your existing account permissions.",
+  "suggestedPrompts": [
+    "Which Jampa profiles can I access?",
+    "Show my upcoming Jampa meetings",
+    "List my current personal goals"
+  ],
+  "author": {
+    "name": "Jampa",
+    "url": "https://jampa.ai"
+  },
+  "keywords": [
+    "meetings",
+    "goals",
+    "conversations",
+    "wellbeing"
+  ],
+  "version": "1.0.0",
+  "logo": "logo.png",
+  "homepage": "https://admin.jampa.ai/ai-connections/help#install",
+  "repository": "https://github.com/eyal-hk/jampa-mcp"
+}
