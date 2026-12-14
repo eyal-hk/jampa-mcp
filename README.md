@@ -37,3 +37,14 @@ codex plugin add jampa@jampa-mcp
 Use the same Google account as on the Jampa website. Return to the original conversation and ask “What tasks were shared in my latest meeting?” if the assistant has not resumed your request.
 
 [Disconnect an assistant](https://admin.jampa.ai/ai-connect) · [Help](https://admin.jampa.ai/ai-connections/help) · [Privacy](https://admin.jampa.ai/ai-connections/privacy) · [Terms](https://admin.jampa.ai/ai-connections/terms) · [Contact](mailto:info@jampa.ai)
+
+## Google Antigravity
+
+Download and extract this repository, then run `agy plugin install .` from its root. Open `/plugin`, expand `jampa` under Installed, and choose **Sign in**. The plugin connects directly to the production server using [mcp_config.json](mcp_config.json). [Antigravity installation guide](https://antigravity.google/docs/build-plugins/)
+
+## Claude and Grok on the web
+
+* In [Claude](https://claude.ai/plugins), choose **Add → Add marketplace → Add from a repository**. Enter `eyal-hk/jampa-mcp`, choose **Use**, then **Sync** if offered. Add Jampa, register automatically and select **Connect**.
+* In [Grok Connectors](https://grok.com/connectors), choose **Add a custom connector**. Use **Jampa** and the server URL above. Leave custom headers empty.
+
+Check that sign-in opens `admin.jampa.ai` for your intended account. After approving access, ask “Which Jampa profiles can I access?” to confirm your connection. Never paste a password or an authorization link into chat.
