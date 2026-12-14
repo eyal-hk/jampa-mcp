@@ -1,0 +1,22 @@
+{
+  "name": "jampa",
+  "displayName": "Jampa",
+  "version": "1.0.1",
+  "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
+  "author": {
+    "name": "Jampa",
+    "email": "info@jampa.ai"
+  },
+  "homepage": "https://admin.jampa.ai/ai-connections/help",
+  "license": "LicenseRef-Proprietary",
+  "mcpServers": {
+    "jampa": {
+      "type": "http",
+      "url": "https://jampa-api.jampa.ai/mcp",
+      "oauth": {
+        "clientId": "jampa-claude-code",
+        "callbackPort": 8767
+      }
+    }
+  }
+}
