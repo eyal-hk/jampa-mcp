@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "jampa": {
+      "url": "https://jampa-api.jampa.ai/mcp"
+    }
+  }
+}
